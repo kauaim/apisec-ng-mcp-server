@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+.gitignore
+
+# Documentation
+*.md
+!README.md
+
+# Test files
+test/
+tests/
+*.test.py
+*_test.py
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+
+# Other
+*.pdf
+*.dmg
+*.pkg
+*.mov
+*.mp4
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.docx
+*.json
+!requirements.txt
+!apisec-ng-mcp-server.py
+
